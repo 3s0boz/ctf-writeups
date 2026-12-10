@@ -32,6 +32,7 @@ Methodology-first writeups from TryHackMe, INE (eJPT preparation), and HackTheBo
 | [Mr Robot CTF](tryhackme/mr-robot-ctf/) | WordPress login user enumeration, Hydra brute force, theme editor RCE, MD5 crack, legacy SUID nmap privesc |
 | [Kenobi](tryhackme/kenobi/) | Anonymous SMB share log leak, ProFTPD mod_copy key copy, NFS mount, SUID PATH hijacking |
 | [Watcher](tryhackme/watcher/) | LFI to FTP-uploaded PHP shell, writable cron script, Python library hijacking, base64 SSH key backup |
+| [Zeno](tryhackme/zeno/) | Unauthenticated file upload in Restaurant Management System (EDB 47520), CIFS credentials in fstab, writable root systemd service with sudo reboot, SUID bash |
 
 ---
 
