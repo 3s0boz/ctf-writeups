@@ -33,6 +33,8 @@ Methodology-first writeups from TryHackMe, INE (eJPT preparation), and HackTheBo
 | [Kenobi](tryhackme/kenobi/) | Anonymous SMB share log leak, ProFTPD mod_copy key copy, NFS mount, SUID PATH hijacking |
 | [Watcher](tryhackme/watcher/) | LFI to FTP-uploaded PHP shell, writable cron script, Python library hijacking, base64 SSH key backup |
 | [Zeno](tryhackme/zeno/) | Unauthenticated file upload in Restaurant Management System (EDB 47520), CIFS credentials in fstab, writable root systemd service with sudo reboot, SUID bash |
+| [CMesS](tryhackme/cmess/) | Gila CMS version from package.json, vhost fuzzing with ffuf, credentials in a dev log, authenticated RCE (EDB 51569), tar wildcard injection in a root cron job |
+| [Wonderland](tryhackme/wonderland/) | Recursive directory path, SSH credentials in page source, Python library hijacking via sudo, PATH hijacking on a SUID binary, Perl cap_setuid |
 
 ---
 
