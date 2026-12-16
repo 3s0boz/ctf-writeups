@@ -164,6 +164,19 @@ id
 uid=1003(hatter) gid=1003(hatter) groups=1003(hatter)
 ```
 
+The clean login is needed for the next step:
+
+```bash
+ls -l /usr/bin/perl
+```
+
+```
+-rwxr-xr-- 2 root hatter 2097720 Nov 19  2018 /usr/bin/perl
+```
+
+Only root and the `hatter` group can execute Perl. The shell from `teaParty` still had
+`rabbit` as its group, so it could not run it.
+
 ### hatter to root
 
 `hatter` cannot use sudo, and the SUID and SGID binaries are standard. Capabilities are
@@ -206,7 +219,8 @@ Delete `/home/alice/random.py` and `/home/rabbit/date`.
 - `teaParty` called `date` without an absolute path through `system()`, so a fake `date` at
   the start of `PATH` gave a shell as `hatter`.
 - Perl had `cap_setuid+ep`, which does not show up in a SUID search but is found with
-  `getcap -r /`.
+  `getcap -r /`. It was executable only by the `hatter` group, so the shell from `teaParty`
+  (group `rabbit`) had to be replaced by a clean login with `hatter`'s password.
 
 ---
 
